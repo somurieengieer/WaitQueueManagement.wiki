@@ -1,5 +1,5 @@
 # 要件
-* トップ画面整備（Administrator登録・ログインのみ可能）
+* トップ画面（Administrator登録・ログインのみ可能）
 * ログイン後画面はAdministrator#show
 * WaitQueueは#new,#show,#edit,#deleteが可能
 * WaitQueueは店頭モード#showStoreとスマホモード#showMobileがある
